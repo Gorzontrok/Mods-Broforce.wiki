@@ -42,3 +42,5 @@
 
   Enfin pour ajouter votre trophé a TrophyManager vous aurez besoin de `TrophyDico.trophyIntObjective.Add("NOM DU TROPHE", Trophy_1);` 
   * La valeur `Key` est le nom du trophé et `Value` la variable qui contient les info du trophé.
+
+Enfin, rajouter votre nouvelle fonction dans la fonction `Load`.
