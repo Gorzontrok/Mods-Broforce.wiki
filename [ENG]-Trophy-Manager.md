@@ -1,3 +1,4 @@
+I'm a little bad in english, so they're maybe some mistake.
 # Sommaire :
  * [Introduction]()
  * [First of all]()
