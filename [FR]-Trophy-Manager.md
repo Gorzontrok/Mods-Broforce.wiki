@@ -1,7 +1,7 @@
 # Sommaire :
- * [Introduction]()
- * [Pour commencer]()
- * [Ajouter des trophés ou un seul]()
+ * [Introduction](https://github.com/Gorzon38/Mods-Broforce/wiki/%5BFR%5D-Trophy-Manager#introduction-)
+ * [Pour commencer](https://github.com/Gorzon38/Mods-Broforce/wiki/%5BFR%5D-Trophy-Manager#introduction-)
+ * [Ajouter des trophés ou un seul](https://github.com/Gorzon38/Mods-Broforce/wiki/%5BFR%5D-Trophy-Manager#ajouter-des-trophés-ou-un-seul-)
 
 ## Introduction :
  Je vais vous montrez comment ajouter des trophés dans mon mod.  
